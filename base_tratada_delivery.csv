@@ -1,0 +1,501 @@
+id_pedido,data_pedido,horario_pedido,dia_semana,categoria,valor_pedido,usa_cupom,clima,distancia_km,transito,veiculo,tempo_entrega
+1,2026-02-21,11:00,Sábado,Hambúrguer,135.94,Não,Ensolarado,10.19,Intenso,Carro,44
+2,2026-01-15,12:00,Quinta-feira,Comida japonesa,76.4,Não,Chuvoso,5.55,Baixo,Bicicleta,41
+3,2026-03-13,11:00,Sexta-feira,Hambúrguer,138.29,Não,Chuvoso,11.83,Baixo,Bicicleta,55
+4,2026-03-02,12:00,Segunda-feira,Lanches,69.05,Sim,Nublado,2.83,Moderado,Moto,33
+5,2026-01-21,18:00,Quarta-feira,Comida japonesa,145.33,Sim,Nublado,14.58,Intenso,Moto,66
+6,2026-03-24,10:00,Terça-feira,Lanches,31.61,Não,Nublado,7.35,Intenso,Carro,52
+7,2026-03-28,21:00,Sábado,Lanches,109.31,Sim,Ensolarado,4.3,Intenso,Moto,35
+8,2026-03-16,19:00,Segunda-feira,Pizza,84.2,Não,Ensolarado,2.03,Moderado,Carro,31
+9,2026-03-16,21:00,Segunda-feira,Hambúrguer,70.39,Não,Nublado,3.38,Baixo,Bicicleta,24
+10,2026-03-29,21:00,Domingo,Bebidas,102.25,Sim,Ensolarado,8.28,Moderado,Bicicleta,37
+11,2026-01-24,21:00,Sábado,Hambúrguer,111.5,Sim,Nublado,5.72,Baixo,Carro,29
+12,2026-01-03,11:00,Sábado,Bebidas,20.57,Não,Chuvoso,12.6,Baixo,Moto,54
+13,2026-01-22,12:00,Quinta-feira,Hambúrguer,41.7,Não,Nublado,7.03,Moderado,Bicicleta,37
+14,2026-02-22,20:00,Domingo,Lanches,112.7,Não,Chuvoso,4.48,Baixo,Moto,36
+15,2026-01-02,18:00,Sexta-feira,Comida japonesa,106.63,Não,Ensolarado,9.64,Baixo,Bicicleta,29
+16,2026-03-29,13:00,Domingo,Comida japonesa,84.51,Sim,Nublado,10.89,Intenso,Carro,60
+17,2026-01-30,21:00,Sexta-feira,Pizza,118.93,Não,Ensolarado,3.34,Baixo,Carro,24
+18,2026-02-07,14:00,Sábado,Bebidas,143.6,Não,Chuvoso,3.35,Moderado,Carro,39
+19,2026-01-02,11:00,Sexta-feira,Bebidas,111.33,Não,Chuvoso,1.51,Moderado,Bicicleta,34
+20,2026-03-05,22:00,Quinta-feira,Bebidas,58.75,Sim,Chuvoso,11.31,Baixo,Moto,52
+21,2026-03-01,19:00,Domingo,Lanches,33.7,Sim,Ensolarado,10.29,Intenso,Moto,48
+22,2026-01-21,13:00,Quarta-feira,Bebidas,121.64,Não,Ensolarado,7.64,Intenso,Moto,46
+23,2026-02-02,20:00,Segunda-feira,Comida japonesa,103.74,Sim,Ensolarado,12.82,Baixo,Bicicleta,45
+24,2026-03-17,14:00,Terça-feira,Lanches,26.26,Sim,Ensolarado,12.28,Baixo,Bicicleta,36
+25,2026-02-27,20:00,Sexta-feira,Hambúrguer,66.81,Sim,Chuvoso,9.19,Moderado,Bicicleta,53
+26,2026-01-22,13:00,Quinta-feira,Bebidas,144.38,Não,Chuvoso,13.16,Baixo,Bicicleta,55
+27,2026-03-30,21:00,Segunda-feira,Bebidas,85.05,Não,Nublado,3.88,Intenso,Bicicleta,41
+28,2026-02-18,14:00,Quarta-feira,Hambúrguer,76.25,Sim,Nublado,2.57,Baixo,Moto,22
+29,2026-02-28,20:00,Sábado,Bebidas,79.5,Não,Ensolarado,4.78,Moderado,Bicicleta,35
+30,2026-02-11,19:00,Quarta-feira,Hambúrguer,47.15,Não,Chuvoso,1.8,Moderado,Bicicleta,34
+31,2026-03-01,12:00,Domingo,Lanches,67.93,Sim,Chuvoso,8.44,Moderado,Moto,43
+32,2026-03-21,10:00,Sábado,Comida japonesa,68.08,Sim,Chuvoso,14.11,Moderado,Bicicleta,64
+33,2026-01-15,12:00,Quinta-feira,Hambúrguer,26.81,Não,Nublado,1.55,Moderado,Moto,23
+34,2026-03-03,13:00,Terça-feira,Pizza,119.78,Sim,Nublado,2.71,Baixo,Moto,27
+35,2026-03-03,11:00,Terça-feira,Hambúrguer,74.15,Não,Chuvoso,7.33,Baixo,Carro,47
+36,2026-02-16,10:00,Segunda-feira,Bebidas,126.88,Não,Chuvoso,14.07,Baixo,Carro,58
+37,2026-03-03,18:00,Terça-feira,Lanches,130.55,Sim,Chuvoso,5.43,Baixo,Carro,42
+38,2026-02-20,19:00,Sexta-feira,Lanches,47.56,Não,Nublado,8.1,Moderado,Carro,49
+39,2026-02-24,18:00,Terça-feira,Hambúrguer,105.46,Não,Chuvoso,1.58,Intenso,Bicicleta,49
+40,2026-03-05,14:00,Quinta-feira,Comida japonesa,81.4,Sim,Chuvoso,3.08,Baixo,Carro,34
+41,2026-01-03,10:00,Sábado,Pizza,134.42,Sim,Ensolarado,14.81,Intenso,Moto,66
+42,2026-02-20,18:00,Sexta-feira,Lanches,48.05,Sim,Ensolarado,14.51,Baixo,Bicicleta,51
+43,2026-01-07,18:00,Quarta-feira,Bebidas,108.12,Não,Nublado,1.07,Baixo,Carro,28
+44,2026-01-21,20:00,Quarta-feira,Bebidas,99.01,Sim,Chuvoso,14.33,Intenso,Moto,69
+45,2026-03-14,12:00,Sábado,Comida japonesa,58.39,Sim,Chuvoso,9.95,Moderado,Bicicleta,47
+46,2026-02-08,20:00,Domingo,Lanches,37.76,Sim,Ensolarado,13.15,Baixo,Bicicleta,39
+47,2026-01-18,10:00,Domingo,Hambúrguer,104.71,Sim,Nublado,7.37,Baixo,Carro,37
+48,2026-01-04,10:00,Domingo,Bebidas,116.02,Não,Ensolarado,8.22,Baixo,Bicicleta,32
+49,2026-03-30,13:00,Segunda-feira,Comida japonesa,61.03,Não,Ensolarado,7.84,Intenso,Moto,45
+50,2026-03-01,20:00,Domingo,Lanches,103.83,Sim,Ensolarado,10.34,Moderado,Bicicleta,44
+51,2026-01-14,15:00,Quarta-feira,Lanches,71.37,Não,Ensolarado,2.96,Intenso,Moto,30
+52,2026-01-09,22:00,Sexta-feira,Lanches,112.72,Sim,Chuvoso,1.42,Intenso,Bicicleta,45
+53,2026-03-31,12:00,Terça-feira,Lanches,45.9,Sim,Chuvoso,5.31,Moderado,Carro,48
+54,2026-02-22,10:00,Domingo,Lanches,135.73,Não,Ensolarado,10.87,Intenso,Moto,54
+55,2026-01-02,13:00,Sexta-feira,Bebidas,57.36,Não,Nublado,3.83,Moderado,Bicicleta,35
+56,2026-03-25,20:00,Quarta-feira,Comida japonesa,67.81,Sim,Nublado,10.43,Baixo,Bicicleta,46
+57,2026-03-01,12:00,Domingo,Lanches,27.55,Sim,Nublado,14.58,Moderado,Bicicleta,54
+58,2026-03-12,20:00,Quinta-feira,Pizza,34.5,Não,Nublado,2.31,Baixo,Moto,21
+59,2026-02-13,18:00,Sexta-feira,Pizza,87.06,Sim,Ensolarado,10.42,Intenso,Moto,56
+60,2026-01-08,13:00,Quinta-feira,Comida japonesa,54.79,Não,Chuvoso,7.21,Intenso,Moto,61
+61,2026-02-16,12:00,Segunda-feira,Hambúrguer,128.61,Sim,Nublado,13.15,Baixo,Carro,48
+62,2026-02-04,21:00,Quarta-feira,Hambúrguer,21.91,Sim,Ensolarado,3.48,Intenso,Carro,36
+63,2026-03-19,14:00,Quinta-feira,Hambúrguer,69.28,Não,Nublado,10.7,Moderado,Moto,46
+64,2026-03-22,14:00,Domingo,Pizza,63.85,Não,Nublado,12.73,Baixo,Bicicleta,39
+65,2026-02-05,12:00,Quinta-feira,Hambúrguer,22.51,Não,Ensolarado,14.22,Intenso,Carro,63
+66,2026-02-19,20:00,Quinta-feira,Bebidas,36.17,Não,Chuvoso,10.57,Baixo,Moto,52
+67,2026-01-04,13:00,Domingo,Lanches,73.77,Não,Chuvoso,7.96,Moderado,Bicicleta,44
+68,2026-01-02,22:00,Sexta-feira,Pizza,84.07,Não,Ensolarado,9.65,Moderado,Carro,44
+69,2026-01-06,14:00,Terça-feira,Comida japonesa,72.56,Não,Chuvoso,13.16,Intenso,Bicicleta,70
+70,2026-02-23,13:00,Segunda-feira,Comida japonesa,89.02,Sim,Ensolarado,8.99,Moderado,Bicicleta,35
+71,2026-01-04,14:00,Domingo,Lanches,97.37,Sim,Ensolarado,1.43,Baixo,Bicicleta,13
+72,2026-02-23,18:00,Segunda-feira,Pizza,21.29,Sim,Ensolarado,14.03,Moderado,Bicicleta,51
+73,2026-03-04,20:00,Quarta-feira,Hambúrguer,80.33,Não,Chuvoso,10.65,Baixo,Carro,47
+74,2026-01-18,18:00,Domingo,Hambúrguer,145.25,Não,Ensolarado,10.47,Baixo,Carro,43
+75,2026-03-31,14:00,Terça-feira,Bebidas,87.47,Não,Nublado,4.02,Moderado,Carro,37
+76,2026-02-13,21:00,Sexta-feira,Bebidas,108.08,Sim,Chuvoso,10.22,Intenso,Moto,64
+77,2026-02-03,21:00,Terça-feira,Hambúrguer,60.54,Não,Chuvoso,6.51,Moderado,Carro,48
+78,2026-03-15,18:00,Domingo,Comida japonesa,120.62,Não,Chuvoso,10.12,Baixo,Bicicleta,53
+79,2026-03-03,21:00,Terça-feira,Comida japonesa,120.48,Sim,Chuvoso,2.49,Baixo,Carro,35
+80,2026-01-14,14:00,Quarta-feira,Bebidas,87.77,Não,Nublado,10.21,Moderado,Bicicleta,47
+81,2026-02-17,12:00,Terça-feira,Lanches,84.51,Sim,Chuvoso,14.99,Intenso,Moto,68
+82,2026-01-15,18:00,Quinta-feira,Hambúrguer,36.32,Sim,Chuvoso,1.67,Intenso,Bicicleta,58
+83,2026-03-13,22:00,Sexta-feira,Bebidas,22.2,Não,Ensolarado,14.68,Baixo,Bicicleta,40
+84,2026-03-19,22:00,Quinta-feira,Bebidas,120.12,Não,Chuvoso,6.7,Baixo,Bicicleta,39
+85,2026-03-28,11:00,Sábado,Hambúrguer,124.93,Não,Nublado,13.19,Intenso,Moto,54
+86,2026-03-03,20:00,Terça-feira,Hambúrguer,35.63,Sim,Nublado,11.95,Moderado,Carro,51
+87,2026-02-09,21:00,Segunda-feira,Comida japonesa,54.53,Sim,Nublado,8.94,Baixo,Carro,37
+88,2026-03-26,21:00,Quinta-feira,Lanches,22.28,Sim,Nublado,11.34,Baixo,Moto,45
+89,2026-03-21,10:00,Sábado,Lanches,58.13,Não,Chuvoso,13.3,Intenso,Bicicleta,62
+90,2026-03-23,15:00,Segunda-feira,Hambúrguer,120.51,Não,Chuvoso,6.66,Moderado,Carro,51
+91,2026-02-22,18:00,Domingo,Pizza,87.33,Não,Nublado,5.58,Intenso,Moto,42
+92,2026-01-24,19:00,Sábado,Bebidas,65.25,Não,Nublado,10.35,Moderado,Carro,45
+93,2026-01-26,21:00,Segunda-feira,Bebidas,68.33,Sim,Chuvoso,12.31,Moderado,Moto,61
+94,2026-03-30,20:00,Segunda-feira,Hambúrguer,20.18,Sim,Nublado,11.67,Moderado,Bicicleta,49
+95,2026-03-01,11:00,Domingo,Pizza,58.97,Sim,Ensolarado,12.17,Baixo,Carro,41
+96,2026-02-10,22:00,Terça-feira,Comida japonesa,104.04,Sim,Nublado,7.1,Intenso,Moto,51
+97,2026-01-29,21:00,Quinta-feira,Hambúrguer,146.65,Não,Nublado,12.45,Intenso,Carro,61
+98,2026-01-15,11:00,Quinta-feira,Hambúrguer,130.12,Não,Ensolarado,2.68,Moderado,Carro,25
+99,2026-02-14,14:00,Sábado,Bebidas,23.07,Não,Ensolarado,8.62,Baixo,Carro,32
+100,2026-03-06,14:00,Sexta-feira,Hambúrguer,136.81,Sim,Chuvoso,1.08,Baixo,Carro,30
+101,2026-03-30,15:00,Segunda-feira,Hambúrguer,121.82,Sim,Chuvoso,5.54,Intenso,Moto,49
+102,2026-03-12,12:00,Quinta-feira,Hambúrguer,121.45,Não,Ensolarado,6.13,Baixo,Bicicleta,31
+103,2026-01-09,19:00,Sexta-feira,Bebidas,79.54,Não,Ensolarado,6.55,Baixo,Moto,29
+104,2026-03-29,10:00,Domingo,Comida japonesa,71.74,Sim,Chuvoso,10.74,Moderado,Moto,55
+105,2026-01-01,15:00,Quinta-feira,Comida japonesa,59.38,Não,Nublado,6.44,Baixo,Moto,37
+106,2026-01-08,13:00,Quinta-feira,Hambúrguer,28.54,Sim,Ensolarado,7.28,Moderado,Bicicleta,35
+107,2026-03-29,10:00,Domingo,Bebidas,49.67,Sim,Chuvoso,4.33,Intenso,Carro,50
+108,2026-03-04,18:00,Quarta-feira,Comida japonesa,52.06,Sim,Nublado,6.23,Baixo,Carro,30
+109,2026-01-11,20:00,Domingo,Comida japonesa,82.93,Não,Ensolarado,4.18,Intenso,Carro,40
+110,2026-03-22,13:00,Domingo,Comida japonesa,117.17,Não,Nublado,2.02,Intenso,Bicicleta,39
+111,2026-01-08,13:00,Quinta-feira,Bebidas,81.6,Sim,Chuvoso,9.45,Baixo,Carro,43
+112,2026-02-04,15:00,Quarta-feira,Bebidas,27.52,Não,Ensolarado,10.35,Baixo,Bicicleta,35
+113,2026-02-04,12:00,Quarta-feira,Hambúrguer,144.51,Sim,Nublado,9.67,Intenso,Carro,51
+114,2026-02-02,15:00,Segunda-feira,Lanches,142.55,Sim,Ensolarado,7.49,Baixo,Carro,27
+115,2026-01-05,18:00,Segunda-feira,Comida japonesa,122.07,Sim,Nublado,6.32,Moderado,Moto,31
+116,2026-02-10,22:00,Terça-feira,Lanches,148.87,Sim,Chuvoso,13.09,Moderado,Bicicleta,58
+117,2026-01-28,21:00,Quarta-feira,Bebidas,90.78,Não,Chuvoso,8.27,Baixo,Moto,37
+118,2026-01-07,21:00,Quarta-feira,Bebidas,145.16,Sim,Ensolarado,7.71,Intenso,Moto,44
+119,2026-03-14,12:00,Sábado,Bebidas,29.83,Sim,Nublado,1.36,Baixo,Moto,19
+120,2026-03-13,18:00,Sexta-feira,Lanches,67.54,Não,Ensolarado,5.78,Baixo,Bicicleta,31
+121,2026-01-12,12:00,Segunda-feira,Bebidas,49.3,Sim,Chuvoso,6.32,Intenso,Bicicleta,39
+122,2026-02-03,11:00,Terça-feira,Hambúrguer,45.46,Sim,Nublado,6.58,Intenso,Carro,44
+123,2026-02-02,21:00,Segunda-feira,Bebidas,38.3,Não,Nublado,9.12,Moderado,Moto,42
+124,2026-02-17,13:00,Terça-feira,Pizza,100.91,Não,Nublado,8.47,Intenso,Carro,49
+125,2026-01-23,19:00,Sexta-feira,Lanches,121.57,Não,Chuvoso,9.51,Moderado,Moto,57
+126,2026-03-03,20:00,Terça-feira,Pizza,95.18,Sim,Ensolarado,11.71,Intenso,Bicicleta,49
+127,2026-03-29,18:00,Domingo,Bebidas,39.11,Não,Ensolarado,12.38,Baixo,Bicicleta,38
+128,2026-02-06,10:00,Sexta-feira,Hambúrguer,125.45,Não,Chuvoso,11.05,Moderado,Bicicleta,56
+129,2026-02-13,12:00,Sexta-feira,Comida japonesa,102.67,Sim,Nublado,14.38,Moderado,Moto,57
+130,2026-03-27,20:00,Sexta-feira,Bebidas,70.46,Sim,Chuvoso,1.26,Moderado,Bicicleta,34
+131,2026-02-04,10:00,Quarta-feira,Hambúrguer,107.64,Sim,Chuvoso,3.74,Baixo,Moto,27
+132,2026-03-06,20:00,Sexta-feira,Lanches,53.79,Sim,Chuvoso,1.11,Baixo,Carro,29
+133,2026-02-16,19:00,Segunda-feira,Pizza,64.87,Sim,Ensolarado,10.06,Baixo,Moto,41
+134,2026-03-19,10:00,Quinta-feira,Pizza,139.27,Não,Chuvoso,13.57,Baixo,Carro,55
+135,2026-01-03,15:00,Sábado,Pizza,57.77,Não,Ensolarado,4.41,Baixo,Moto,25
+136,2026-01-01,14:00,Quinta-feira,Lanches,81.1,Não,Ensolarado,13.98,Moderado,Carro,45
+137,2026-01-05,15:00,Segunda-feira,Hambúrguer,135.72,Sim,Ensolarado,1.84,Baixo,Bicicleta,14
+138,2026-03-31,21:00,Terça-feira,Lanches,112.0,Sim,Nublado,14.08,Moderado,Carro,53
+139,2026-01-14,14:00,Quarta-feira,Pizza,28.09,Sim,Ensolarado,5.92,Baixo,Bicicleta,21
+140,2026-01-27,15:00,Terça-feira,Bebidas,39.15,Não,Ensolarado,2.42,Intenso,Bicicleta,38
+141,2026-01-09,14:00,Sexta-feira,Comida japonesa,21.02,Não,Nublado,7.8,Moderado,Carro,37
+142,2026-03-20,22:00,Sexta-feira,Lanches,102.02,Sim,Ensolarado,4.59,Intenso,Moto,39
+143,2026-01-15,14:00,Quinta-feira,Lanches,78.2,Não,Chuvoso,4.99,Moderado,Moto,35
+144,2026-03-31,13:00,Terça-feira,Hambúrguer,37.46,Sim,Chuvoso,5.3,Intenso,Moto,51
+145,2026-02-11,12:00,Quarta-feira,Hambúrguer,144.53,Não,Ensolarado,12.24,Baixo,Moto,35
+146,2026-03-18,12:00,Quarta-feira,Lanches,88.86,Não,Nublado,8.55,Baixo,Moto,27
+147,2026-02-20,13:00,Sexta-feira,Pizza,51.45,Não,Chuvoso,5.36,Baixo,Bicicleta,40
+148,2026-03-04,20:00,Quarta-feira,Comida japonesa,85.08,Sim,Nublado,9.54,Moderado,Moto,51
+149,2026-02-21,11:00,Sábado,Hambúrguer,108.35,Não,Nublado,11.03,Intenso,Bicicleta,61
+150,2026-01-04,20:00,Domingo,Pizza,29.91,Não,Chuvoso,4.82,Baixo,Bicicleta,39
+151,2026-01-23,10:00,Sexta-feira,Bebidas,84.51,Sim,Nublado,6.79,Intenso,Bicicleta,46
+152,2026-01-15,10:00,Quinta-feira,Hambúrguer,124.91,Não,Chuvoso,2.71,Intenso,Carro,51
+153,2026-02-12,14:00,Quinta-feira,Pizza,79.76,Sim,Nublado,3.54,Baixo,Carro,31
+154,2026-01-29,15:00,Quinta-feira,Pizza,91.06,Sim,Chuvoso,10.54,Baixo,Bicicleta,49
+155,2026-02-05,15:00,Quinta-feira,Comida japonesa,76.27,Sim,Ensolarado,3.54,Intenso,Carro,32
+156,2026-01-13,12:00,Terça-feira,Comida japonesa,25.71,Sim,Chuvoso,8.35,Baixo,Moto,42
+157,2026-02-01,18:00,Domingo,Bebidas,41.55,Sim,Chuvoso,10.93,Baixo,Moto,56
+158,2026-03-12,20:00,Quinta-feira,Pizza,77.92,Não,Chuvoso,2.5,Baixo,Bicicleta,32
+159,2026-02-28,22:00,Sábado,Pizza,47.19,Sim,Chuvoso,8.94,Moderado,Moto,38
+160,2026-03-27,21:00,Sexta-feira,Comida japonesa,26.5,Sim,Nublado,4.59,Intenso,Bicicleta,37
+161,2026-01-28,19:00,Quarta-feira,Hambúrguer,129.67,Sim,Ensolarado,14.48,Intenso,Bicicleta,57
+162,2026-03-07,15:00,Sábado,Hambúrguer,147.56,Sim,Chuvoso,7.77,Moderado,Moto,53
+163,2026-02-11,19:00,Quarta-feira,Lanches,123.11,Não,Nublado,12.28,Intenso,Carro,57
+164,2026-02-14,14:00,Sábado,Comida japonesa,130.99,Sim,Ensolarado,8.7,Baixo,Moto,37
+165,2026-03-03,19:00,Terça-feira,Lanches,51.46,Não,Ensolarado,1.61,Intenso,Moto,31
+166,2026-02-26,21:00,Quinta-feira,Comida japonesa,144.88,Sim,Ensolarado,9.86,Baixo,Bicicleta,27
+167,2026-01-06,13:00,Terça-feira,Bebidas,45.6,Não,Ensolarado,14.32,Moderado,Bicicleta,48
+168,2026-01-28,21:00,Quarta-feira,Pizza,143.69,Sim,Chuvoso,9.42,Baixo,Bicicleta,47
+169,2026-01-28,19:00,Quarta-feira,Bebidas,149.33,Sim,Chuvoso,12.47,Intenso,Bicicleta,68
+170,2026-02-13,21:00,Sexta-feira,Comida japonesa,112.52,Não,Nublado,13.38,Intenso,Carro,56
+171,2026-03-25,11:00,Quarta-feira,Pizza,147.55,Sim,Nublado,4.19,Intenso,Carro,41
+172,2026-01-30,14:00,Sexta-feira,Hambúrguer,94.04,Não,Nublado,3.97,Moderado,Carro,44
+173,2026-03-03,20:00,Terça-feira,Hambúrguer,53.74,Sim,Ensolarado,9.55,Moderado,Bicicleta,35
+174,2026-03-16,13:00,Segunda-feira,Lanches,76.81,Não,Ensolarado,6.75,Intenso,Bicicleta,46
+175,2026-03-30,22:00,Segunda-feira,Comida japonesa,97.16,Sim,Chuvoso,12.76,Baixo,Bicicleta,44
+176,2026-03-03,15:00,Terça-feira,Comida japonesa,29.5,Sim,Ensolarado,13.6,Moderado,Carro,52
+177,2026-01-01,10:00,Quinta-feira,Hambúrguer,100.9,Não,Ensolarado,5.95,Intenso,Bicicleta,38
+178,2026-01-27,20:00,Terça-feira,Bebidas,147.55,Sim,Ensolarado,4.32,Intenso,Moto,40
+179,2026-03-03,10:00,Terça-feira,Pizza,44.71,Sim,Nublado,11.93,Moderado,Moto,44
+180,2026-03-18,14:00,Quarta-feira,Bebidas,123.04,Sim,Nublado,4.85,Moderado,Bicicleta,36
+181,2026-01-03,13:00,Sábado,Bebidas,138.03,Sim,Chuvoso,12.52,Moderado,Moto,54
+182,2026-03-11,12:00,Quarta-feira,Hambúrguer,142.68,Sim,Ensolarado,6.93,Baixo,Moto,26
+183,2026-03-13,15:00,Sexta-feira,Hambúrguer,144.82,Sim,Ensolarado,10.35,Baixo,Carro,37
+184,2026-01-27,11:00,Terça-feira,Hambúrguer,87.79,Não,Chuvoso,2.34,Intenso,Bicicleta,45
+185,2026-01-09,12:00,Sexta-feira,Lanches,147.05,Não,Ensolarado,9.73,Moderado,Bicicleta,42
+186,2026-03-03,14:00,Terça-feira,Bebidas,118.45,Não,Ensolarado,7.32,Baixo,Carro,29
+187,2026-02-06,20:00,Sexta-feira,Comida japonesa,41.02,Sim,Nublado,9.21,Moderado,Moto,44
+188,2026-02-20,11:00,Sexta-feira,Pizza,82.0,Não,Chuvoso,3.35,Intenso,Moto,50
+189,2026-02-13,21:00,Sexta-feira,Lanches,113.38,Sim,Chuvoso,11.32,Baixo,Bicicleta,48
+190,2026-01-24,19:00,Sábado,Comida japonesa,52.15,Sim,Chuvoso,13.08,Baixo,Moto,49
+191,2026-03-20,11:00,Sexta-feira,Bebidas,103.28,Sim,Chuvoso,4.03,Baixo,Carro,33
+192,2026-02-28,22:00,Sábado,Hambúrguer,106.66,Sim,Nublado,2.34,Intenso,Carro,43
+193,2026-02-01,14:00,Domingo,Bebidas,41.15,Não,Nublado,1.33,Moderado,Bicicleta,28
+194,2026-03-29,18:00,Domingo,Pizza,93.46,Sim,Ensolarado,9.99,Baixo,Carro,32
+195,2026-02-21,19:00,Sábado,Lanches,120.31,Não,Ensolarado,9.5,Intenso,Carro,51
+196,2026-03-03,10:00,Terça-feira,Lanches,84.86,Sim,Ensolarado,8.65,Moderado,Bicicleta,40
+197,2026-02-27,15:00,Sexta-feira,Pizza,21.57,Não,Ensolarado,4.25,Intenso,Carro,41
+198,2026-02-21,10:00,Sábado,Comida japonesa,21.18,Não,Nublado,6.47,Moderado,Carro,34
+199,2026-01-12,11:00,Segunda-feira,Comida japonesa,66.41,Não,Chuvoso,9.32,Intenso,Carro,58
+200,2026-02-08,10:00,Domingo,Lanches,140.41,Não,Nublado,7.95,Moderado,Moto,38
+201,2026-01-02,22:00,Sexta-feira,Lanches,49.73,Não,Ensolarado,14.83,Baixo,Bicicleta,43
+202,2026-01-03,14:00,Sábado,Hambúrguer,102.47,Não,Nublado,2.91,Moderado,Bicicleta,33
+203,2026-02-25,21:00,Quarta-feira,Comida japonesa,48.87,Sim,Chuvoso,10.73,Intenso,Bicicleta,65
+204,2026-03-22,20:00,Domingo,Pizza,61.82,Não,Chuvoso,6.66,Intenso,Moto,57
+205,2026-02-28,15:00,Sábado,Comida japonesa,130.25,Sim,Nublado,6.99,Moderado,Moto,44
+206,2026-01-02,22:00,Sexta-feira,Hambúrguer,114.75,Não,Nublado,11.05,Baixo,Bicicleta,44
+207,2026-01-02,22:00,Sexta-feira,Lanches,32.4,Sim,Nublado,10.69,Baixo,Moto,40
+208,2026-02-23,10:00,Segunda-feira,Lanches,75.73,Não,Ensolarado,14.88,Moderado,Bicicleta,46
+209,2026-03-28,10:00,Sábado,Hambúrguer,23.79,Não,Nublado,2.8,Moderado,Moto,28
+210,2026-01-01,11:00,Quinta-feira,Pizza,82.52,Sim,Nublado,2.46,Intenso,Carro,38
+211,2026-01-19,20:00,Segunda-feira,Lanches,106.12,Não,Nublado,11.14,Baixo,Carro,45
+212,2026-01-02,12:00,Sexta-feira,Bebidas,35.41,Não,Chuvoso,9.1,Moderado,Bicicleta,51
+213,2026-02-22,10:00,Domingo,Lanches,57.56,Não,Chuvoso,4.84,Baixo,Moto,34
+214,2026-02-13,14:00,Sexta-feira,Bebidas,71.72,Sim,Ensolarado,2.11,Moderado,Moto,22
+215,2026-03-31,18:00,Terça-feira,Hambúrguer,139.54,Não,Ensolarado,2.2,Moderado,Carro,25
+216,2026-02-01,15:00,Domingo,Hambúrguer,149.12,Sim,Chuvoso,13.52,Baixo,Carro,58
+217,2026-03-11,10:00,Quarta-feira,Lanches,25.84,Não,Chuvoso,3.69,Moderado,Moto,47
+218,2026-02-01,14:00,Domingo,Comida japonesa,118.93,Não,Chuvoso,5.53,Moderado,Moto,43
+219,2026-03-09,14:00,Segunda-feira,Bebidas,68.32,Sim,Nublado,4.17,Intenso,Moto,42
+220,2026-02-24,15:00,Terça-feira,Pizza,71.02,Não,Nublado,5.97,Moderado,Moto,32
+221,2026-03-16,12:00,Segunda-feira,Lanches,118.05,Não,Chuvoso,1.97,Moderado,Moto,45
+222,2026-02-25,14:00,Quarta-feira,Pizza,139.4,Sim,Nublado,8.27,Moderado,Moto,36
+223,2026-01-17,18:00,Sábado,Lanches,143.62,Não,Nublado,1.95,Intenso,Bicicleta,43
+224,2026-02-07,14:00,Sábado,Comida japonesa,95.03,Sim,Ensolarado,12.2,Baixo,Moto,38
+225,2026-01-24,14:00,Sábado,Comida japonesa,66.43,Sim,Chuvoso,4.27,Intenso,Carro,48
+226,2026-03-10,14:00,Terça-feira,Comida japonesa,122.38,Sim,Chuvoso,8.56,Intenso,Bicicleta,55
+227,2026-03-11,21:00,Quarta-feira,Comida japonesa,52.63,Não,Nublado,13.32,Baixo,Moto,55
+228,2026-03-27,21:00,Sexta-feira,Hambúrguer,93.33,Sim,Chuvoso,10.11,Intenso,Carro,63
+229,2026-01-11,12:00,Domingo,Hambúrguer,66.62,Sim,Ensolarado,8.46,Baixo,Bicicleta,32
+230,2026-01-16,10:00,Sexta-feira,Bebidas,105.36,Não,Ensolarado,5.54,Intenso,Carro,45
+231,2026-03-14,14:00,Sábado,Pizza,51.25,Sim,Ensolarado,5.66,Baixo,Moto,24
+232,2026-02-28,20:00,Sábado,Lanches,44.91,Não,Chuvoso,10.37,Moderado,Moto,54
+233,2026-03-11,10:00,Quarta-feira,Lanches,139.37,Não,Chuvoso,14.92,Intenso,Moto,72
+234,2026-03-21,12:00,Sábado,Hambúrguer,33.23,Não,Chuvoso,10.27,Intenso,Moto,60
+235,2026-01-03,13:00,Sábado,Lanches,85.77,Não,Chuvoso,8.81,Intenso,Bicicleta,64
+236,2026-01-20,10:00,Terça-feira,Hambúrguer,48.71,Sim,Chuvoso,11.23,Intenso,Bicicleta,64
+237,2026-02-28,10:00,Sábado,Bebidas,25.06,Sim,Ensolarado,7.51,Moderado,Carro,30
+238,2026-02-05,19:00,Quinta-feira,Pizza,24.68,Sim,Nublado,1.84,Intenso,Moto,36
+239,2026-01-19,11:00,Segunda-feira,Bebidas,42.78,Sim,Ensolarado,8.87,Moderado,Carro,40
+240,2026-03-31,19:00,Terça-feira,Comida japonesa,132.68,Sim,Chuvoso,14.41,Moderado,Bicicleta,58
+241,2026-03-08,18:00,Domingo,Comida japonesa,56.72,Não,Ensolarado,3.45,Moderado,Moto,25
+242,2026-01-19,21:00,Segunda-feira,Comida japonesa,143.56,Sim,Chuvoso,10.66,Moderado,Moto,52
+243,2026-01-20,21:00,Terça-feira,Bebidas,95.61,Sim,Chuvoso,3.81,Baixo,Bicicleta,40
+244,2026-03-12,11:00,Quinta-feira,Lanches,76.76,Sim,Ensolarado,8.5,Baixo,Bicicleta,30
+245,2026-02-21,15:00,Sábado,Pizza,95.41,Não,Chuvoso,2.35,Intenso,Bicicleta,52
+246,2026-02-02,15:00,Segunda-feira,Comida japonesa,87.17,Não,Nublado,7.31,Baixo,Bicicleta,31
+247,2026-02-09,12:00,Segunda-feira,Comida japonesa,118.64,Sim,Chuvoso,11.59,Baixo,Bicicleta,51
+248,2026-02-08,22:00,Domingo,Comida japonesa,56.72,Não,Nublado,5.87,Intenso,Moto,44
+249,2026-03-23,11:00,Segunda-feira,Pizza,65.9,Sim,Nublado,10.31,Intenso,Bicicleta,58
+250,2026-01-01,10:00,Quinta-feira,Comida japonesa,136.23,Sim,Chuvoso,12.14,Intenso,Moto,62
+251,2026-01-11,15:00,Domingo,Pizza,143.04,Não,Ensolarado,13.98,Baixo,Moto,46
+252,2026-02-26,14:00,Quinta-feira,Comida japonesa,136.03,Não,Nublado,4.28,Baixo,Bicicleta,28
+253,2026-03-30,22:00,Segunda-feira,Bebidas,74.53,Sim,Ensolarado,6.59,Intenso,Bicicleta,41
+254,2026-02-19,20:00,Quinta-feira,Bebidas,121.45,Sim,Nublado,3.13,Moderado,Moto,31
+255,2026-01-23,10:00,Sexta-feira,Pizza,81.92,Não,Chuvoso,14.89,Intenso,Bicicleta,78
+256,2026-01-31,18:00,Sábado,Bebidas,84.68,Sim,Chuvoso,13.98,Moderado,Bicicleta,62
+257,2026-02-11,14:00,Quarta-feira,Pizza,46.61,Não,Nublado,8.56,Moderado,Bicicleta,39
+258,2026-01-07,14:00,Quarta-feira,Bebidas,96.85,Sim,Chuvoso,12.79,Intenso,Carro,63
+259,2026-01-16,11:00,Sexta-feira,Bebidas,44.2,Não,Nublado,8.29,Intenso,Moto,53
+260,2026-03-31,22:00,Terça-feira,Pizza,63.1,Sim,Chuvoso,9.73,Intenso,Carro,62
+261,2026-03-01,12:00,Domingo,Lanches,131.15,Sim,Ensolarado,2.25,Baixo,Bicicleta,22
+262,2026-01-02,18:00,Sexta-feira,Bebidas,46.92,Não,Chuvoso,11.57,Moderado,Carro,50
+263,2026-01-01,15:00,Quinta-feira,Comida japonesa,29.25,Sim,Ensolarado,2.79,Baixo,Bicicleta,16
+264,2026-02-17,11:00,Terça-feira,Lanches,28.97,Sim,Chuvoso,12.56,Baixo,Carro,57
+265,2026-01-12,15:00,Segunda-feira,Pizza,142.3,Não,Ensolarado,11.95,Intenso,Bicicleta,55
+266,2026-03-10,11:00,Terça-feira,Lanches,85.9,Sim,Chuvoso,10.92,Baixo,Carro,51
+267,2026-02-06,11:00,Sexta-feira,Hambúrguer,73.22,Sim,Ensolarado,1.51,Intenso,Carro,29
+268,2026-02-01,11:00,Domingo,Hambúrguer,125.41,Sim,Nublado,5.24,Moderado,Carro,32
+269,2026-01-09,22:00,Sexta-feira,Bebidas,128.66,Não,Nublado,4.68,Intenso,Moto,47
+270,2026-01-19,12:00,Segunda-feira,Bebidas,63.18,Não,Ensolarado,6.04,Baixo,Carro,31
+271,2026-02-17,11:00,Terça-feira,Comida japonesa,110.17,Não,Chuvoso,2.23,Baixo,Moto,27
+272,2026-03-21,13:00,Sábado,Lanches,120.25,Sim,Ensolarado,14.12,Intenso,Bicicleta,53
+273,2026-01-03,20:00,Sábado,Hambúrguer,105.1,Sim,Chuvoso,8.75,Intenso,Carro,59
+274,2026-01-20,15:00,Terça-feira,Bebidas,39.71,Sim,Nublado,5.28,Baixo,Bicicleta,26
+275,2026-01-24,10:00,Sábado,Lanches,133.86,Sim,Chuvoso,6.56,Moderado,Bicicleta,43
+276,2026-02-23,19:00,Segunda-feira,Bebidas,90.08,Não,Nublado,7.26,Moderado,Carro,35
+277,2026-02-02,18:00,Segunda-feira,Bebidas,56.72,Sim,Chuvoso,9.41,Intenso,Moto,59
+278,2026-01-24,21:00,Sábado,Hambúrguer,75.28,Sim,Chuvoso,8.22,Moderado,Carro,45
+279,2026-03-16,12:00,Segunda-feira,Hambúrguer,24.88,Sim,Chuvoso,13.87,Baixo,Bicicleta,50
+280,2026-03-13,10:00,Sexta-feira,Bebidas,36.62,Não,Ensolarado,7.96,Intenso,Bicicleta,47
+281,2026-02-05,14:00,Quinta-feira,Pizza,119.52,Sim,Ensolarado,14.89,Baixo,Carro,45
+282,2026-02-07,13:00,Sábado,Bebidas,20.0,Sim,Nublado,12.92,Baixo,Moto,47
+283,2026-03-25,21:00,Quarta-feira,Bebidas,74.15,Sim,Nublado,3.92,Moderado,Moto,26
+284,2026-03-30,19:00,Segunda-feira,Comida japonesa,87.93,Sim,Ensolarado,14.03,Intenso,Bicicleta,58
+285,2026-01-25,10:00,Domingo,Comida japonesa,27.1,Sim,Nublado,2.63,Intenso,Bicicleta,48
+286,2026-01-18,21:00,Domingo,Comida japonesa,146.5,Não,Ensolarado,12.44,Moderado,Moto,44
+287,2026-03-23,10:00,Segunda-feira,Pizza,49.4,Sim,Chuvoso,6.33,Baixo,Carro,43
+288,2026-03-07,13:00,Sábado,Pizza,59.55,Sim,Nublado,13.29,Baixo,Bicicleta,49
+289,2026-02-23,19:00,Segunda-feira,Bebidas,59.51,Sim,Nublado,13.15,Baixo,Moto,49
+290,2026-02-04,14:00,Quarta-feira,Comida japonesa,49.95,Sim,Ensolarado,12.28,Baixo,Bicicleta,40
+291,2026-03-21,11:00,Sábado,Pizza,20.19,Sim,Nublado,12.06,Intenso,Carro,60
+292,2026-03-02,15:00,Segunda-feira,Hambúrguer,114.81,Sim,Nublado,5.27,Intenso,Moto,47
+293,2026-02-10,14:00,Terça-feira,Bebidas,145.69,Sim,Chuvoso,2.13,Moderado,Bicicleta,40
+294,2026-02-02,11:00,Segunda-feira,Lanches,49.16,Sim,Nublado,6.64,Moderado,Carro,34
+295,2026-03-09,22:00,Segunda-feira,Bebidas,106.2,Sim,Chuvoso,3.43,Intenso,Bicicleta,42
+296,2026-02-02,22:00,Segunda-feira,Lanches,116.45,Sim,Ensolarado,10.73,Intenso,Carro,45
+297,2026-01-14,22:00,Quarta-feira,Comida japonesa,130.3,Não,Nublado,5.85,Baixo,Carro,30
+298,2026-01-21,12:00,Quarta-feira,Lanches,74.94,Não,Chuvoso,14.66,Baixo,Moto,59
+299,2026-02-17,20:00,Terça-feira,Comida japonesa,59.38,Não,Ensolarado,9.97,Moderado,Carro,37
+300,2026-01-20,18:00,Terça-feira,Hambúrguer,62.29,Não,Nublado,12.51,Intenso,Bicicleta,63
+301,2026-01-08,18:00,Quinta-feira,Lanches,112.64,Sim,Ensolarado,2.86,Moderado,Carro,25
+302,2026-01-07,22:00,Quarta-feira,Bebidas,126.18,Não,Nublado,13.07,Intenso,Carro,58
+303,2026-03-08,15:00,Domingo,Comida japonesa,43.61,Não,Ensolarado,13.92,Baixo,Moto,39
+304,2026-01-17,19:00,Sábado,Bebidas,68.22,Sim,Ensolarado,7.82,Moderado,Carro,29
+305,2026-02-02,13:00,Segunda-feira,Pizza,137.25,Não,Chuvoso,9.49,Moderado,Carro,53
+306,2026-02-17,19:00,Terça-feira,Comida japonesa,124.87,Não,Ensolarado,11.71,Intenso,Bicicleta,60
+307,2026-03-17,13:00,Terça-feira,Lanches,148.03,Sim,Nublado,3.45,Baixo,Moto,26
+308,2026-02-28,19:00,Sábado,Comida japonesa,118.05,Sim,Nublado,8.04,Moderado,Moto,34
+309,2026-03-27,20:00,Sexta-feira,Bebidas,71.12,Sim,Chuvoso,6.58,Baixo,Moto,43
+310,2026-01-22,12:00,Quinta-feira,Hambúrguer,96.78,Não,Nublado,3.05,Moderado,Carro,25
+311,2026-01-30,12:00,Sexta-feira,Comida japonesa,105.93,Não,Nublado,6.15,Baixo,Moto,26
+312,2026-02-07,22:00,Sábado,Lanches,30.2,Sim,Nublado,1.95,Intenso,Carro,37
+313,2026-02-20,11:00,Sexta-feira,Pizza,90.78,Sim,Ensolarado,1.36,Moderado,Carro,24
+314,2026-02-23,21:00,Segunda-feira,Hambúrguer,112.21,Não,Ensolarado,2.89,Moderado,Bicicleta,23
+315,2026-01-08,12:00,Quinta-feira,Pizza,41.75,Sim,Nublado,14.48,Baixo,Bicicleta,47
+316,2026-01-27,12:00,Terça-feira,Comida japonesa,121.48,Não,Chuvoso,8.69,Baixo,Bicicleta,47
+317,2026-01-27,14:00,Terça-feira,Bebidas,95.89,Sim,Ensolarado,14.52,Moderado,Bicicleta,53
+318,2026-01-21,14:00,Quarta-feira,Bebidas,143.79,Sim,Chuvoso,7.05,Intenso,Bicicleta,61
+319,2026-01-30,11:00,Sexta-feira,Lanches,25.51,Não,Nublado,5.37,Baixo,Carro,37
+320,2026-01-28,21:00,Quarta-feira,Bebidas,54.49,Sim,Nublado,8.09,Baixo,Carro,38
+321,2026-03-05,15:00,Quinta-feira,Hambúrguer,98.2,Sim,Ensolarado,7.15,Baixo,Moto,28
+322,2026-03-10,14:00,Terça-feira,Bebidas,58.55,Sim,Nublado,2.48,Moderado,Carro,33
+323,2026-03-02,15:00,Segunda-feira,Lanches,112.88,Não,Ensolarado,9.97,Moderado,Carro,43
+324,2026-02-17,10:00,Terça-feira,Comida japonesa,118.67,Sim,Nublado,4.02,Moderado,Bicicleta,35
+325,2026-01-19,14:00,Segunda-feira,Comida japonesa,33.33,Sim,Nublado,9.67,Moderado,Carro,45
+326,2026-01-04,20:00,Domingo,Bebidas,86.8,Sim,Ensolarado,10.1,Intenso,Bicicleta,47
+327,2026-02-04,21:00,Quarta-feira,Pizza,86.16,Sim,Ensolarado,3.13,Intenso,Moto,32
+328,2026-03-05,11:00,Quinta-feira,Comida japonesa,68.01,Sim,Ensolarado,1.86,Moderado,Moto,24
+329,2026-02-18,10:00,Quarta-feira,Bebidas,141.28,Sim,Nublado,11.93,Intenso,Carro,58
+330,2026-01-17,21:00,Sábado,Lanches,127.58,Não,Nublado,7.44,Baixo,Moto,31
+331,2026-02-13,22:00,Sexta-feira,Bebidas,110.64,Não,Chuvoso,1.81,Baixo,Carro,32
+332,2026-01-30,20:00,Sexta-feira,Comida japonesa,112.86,Sim,Ensolarado,14.93,Baixo,Moto,53
+333,2026-02-15,21:00,Domingo,Lanches,80.02,Não,Nublado,1.81,Moderado,Bicicleta,22
+334,2026-01-06,20:00,Terça-feira,Bebidas,139.73,Não,Nublado,10.73,Baixo,Bicicleta,43
+335,2026-02-06,20:00,Sexta-feira,Hambúrguer,110.3,Sim,Ensolarado,14.77,Intenso,Bicicleta,59
+336,2026-01-24,15:00,Sábado,Lanches,114.77,Não,Chuvoso,4.35,Moderado,Bicicleta,44
+337,2026-02-15,19:00,Domingo,Hambúrguer,132.02,Não,Ensolarado,2.99,Intenso,Carro,34
+338,2026-02-22,22:00,Domingo,Pizza,55.63,Não,Chuvoso,2.7,Baixo,Moto,32
+339,2026-03-01,10:00,Domingo,Lanches,124.92,Não,Nublado,5.25,Baixo,Carro,30
+340,2026-03-04,21:00,Quarta-feira,Hambúrguer,45.38,Não,Chuvoso,2.41,Baixo,Bicicleta,31
+341,2026-03-26,13:00,Quinta-feira,Comida japonesa,64.89,Não,Nublado,10.69,Moderado,Carro,40
+342,2026-02-01,10:00,Domingo,Comida japonesa,63.63,Não,Ensolarado,1.87,Intenso,Moto,33
+343,2026-03-28,19:00,Sábado,Pizza,147.21,Não,Ensolarado,8.13,Moderado,Carro,32
+344,2026-02-02,10:00,Segunda-feira,Lanches,131.35,Sim,Ensolarado,14.95,Moderado,Moto,54
+345,2026-03-08,12:00,Domingo,Lanches,111.15,Sim,Chuvoso,12.4,Baixo,Carro,44
+346,2026-01-18,13:00,Domingo,Lanches,114.52,Não,Nublado,9.61,Moderado,Moto,48
+347,2026-01-25,19:00,Domingo,Pizza,93.07,Não,Ensolarado,5.29,Moderado,Moto,33
+348,2026-02-23,15:00,Segunda-feira,Lanches,143.12,Sim,Ensolarado,9.73,Baixo,Bicicleta,36
+349,2026-02-27,21:00,Sexta-feira,Comida japonesa,84.51,Não,Nublado,8.38,Moderado,Moto,33
+350,2026-03-08,18:00,Domingo,Hambúrguer,69.47,Não,Ensolarado,6.97,Baixo,Bicicleta,28
+351,2026-02-15,19:00,Domingo,Comida japonesa,41.19,Sim,Nublado,2.83,Baixo,Bicicleta,29
+352,2026-01-24,11:00,Sábado,Comida japonesa,122.21,Sim,Nublado,13.41,Baixo,Bicicleta,44
+353,2026-02-01,21:00,Domingo,Hambúrguer,115.48,Sim,Nublado,7.3,Baixo,Carro,29
+354,2026-02-16,22:00,Segunda-feira,Comida japonesa,69.97,Não,Nublado,3.72,Moderado,Carro,30
+355,2026-03-27,19:00,Sexta-feira,Pizza,23.28,Não,Nublado,6.15,Baixo,Carro,31
+356,2026-01-23,12:00,Sexta-feira,Hambúrguer,129.07,Sim,Chuvoso,6.8,Baixo,Carro,37
+357,2026-03-07,18:00,Sábado,Comida japonesa,21.48,Sim,Ensolarado,12.59,Moderado,Moto,51
+358,2026-01-27,12:00,Terça-feira,Bebidas,111.48,Não,Chuvoso,11.27,Moderado,Moto,55
+359,2026-01-02,18:00,Sexta-feira,Comida japonesa,146.13,Sim,Ensolarado,11.77,Intenso,Carro,51
+360,2026-03-31,22:00,Terça-feira,Pizza,76.9,Não,Chuvoso,1.15,Moderado,Moto,30
+361,2026-01-17,11:00,Sábado,Lanches,50.55,Não,Nublado,6.83,Moderado,Moto,41
+362,2026-02-02,21:00,Segunda-feira,Comida japonesa,111.63,Sim,Ensolarado,7.74,Intenso,Bicicleta,47
+363,2026-01-09,15:00,Sexta-feira,Lanches,126.23,Sim,Ensolarado,1.27,Moderado,Bicicleta,20
+364,2026-02-12,12:00,Quinta-feira,Bebidas,91.04,Não,Chuvoso,4.64,Moderado,Bicicleta,33
+365,2026-02-17,12:00,Terça-feira,Comida japonesa,145.71,Sim,Chuvoso,11.64,Moderado,Bicicleta,58
+366,2026-02-08,20:00,Domingo,Hambúrguer,26.72,Sim,Ensolarado,2.92,Moderado,Moto,26
+367,2026-02-11,18:00,Quarta-feira,Lanches,85.62,Sim,Chuvoso,8.49,Intenso,Carro,60
+368,2026-01-26,14:00,Segunda-feira,Bebidas,113.4,Sim,Chuvoso,4.01,Moderado,Moto,49
+369,2026-02-19,21:00,Quinta-feira,Hambúrguer,132.14,Não,Chuvoso,1.17,Moderado,Moto,35
+370,2026-01-25,18:00,Domingo,Hambúrguer,43.3,Não,Nublado,4.38,Intenso,Moto,41
+371,2026-01-24,20:00,Sábado,Hambúrguer,124.0,Não,Nublado,14.66,Baixo,Bicicleta,44
+372,2026-01-13,10:00,Terça-feira,Hambúrguer,91.85,Não,Chuvoso,12.22,Intenso,Bicicleta,65
+373,2026-03-01,18:00,Domingo,Comida japonesa,71.55,Sim,Chuvoso,14.43,Baixo,Bicicleta,57
+374,2026-01-07,15:00,Quarta-feira,Comida japonesa,37.12,Sim,Nublado,7.83,Intenso,Carro,50
+375,2026-02-26,21:00,Quinta-feira,Comida japonesa,132.49,Não,Nublado,2.54,Intenso,Moto,46
+376,2026-02-05,20:00,Quinta-feira,Bebidas,40.45,Não,Ensolarado,8.67,Moderado,Carro,40
+377,2026-02-14,10:00,Sábado,Bebidas,60.27,Sim,Ensolarado,7.36,Baixo,Bicicleta,29
+378,2026-01-20,13:00,Terça-feira,Bebidas,57.71,Não,Nublado,12.82,Moderado,Carro,48
+379,2026-03-06,20:00,Sexta-feira,Pizza,133.28,Não,Chuvoso,2.37,Baixo,Moto,33
+380,2026-01-08,13:00,Quinta-feira,Bebidas,107.45,Sim,Chuvoso,7.84,Intenso,Moto,54
+381,2026-01-16,21:00,Sexta-feira,Comida japonesa,123.57,Não,Chuvoso,3.1,Intenso,Bicicleta,49
+382,2026-01-14,12:00,Quarta-feira,Comida japonesa,52.56,Sim,Chuvoso,5.55,Baixo,Bicicleta,40
+383,2026-03-17,20:00,Terça-feira,Pizza,101.23,Sim,Ensolarado,11.32,Moderado,Carro,43
+384,2026-03-28,11:00,Sábado,Pizza,94.33,Não,Nublado,7.66,Moderado,Bicicleta,38
+385,2026-01-15,13:00,Quinta-feira,Bebidas,128.27,Sim,Chuvoso,6.26,Moderado,Bicicleta,37
+386,2026-03-07,15:00,Sábado,Lanches,137.79,Não,Ensolarado,6.52,Moderado,Moto,39
+387,2026-02-01,11:00,Domingo,Pizza,21.58,Sim,Chuvoso,7.43,Intenso,Bicicleta,58
+388,2026-03-28,19:00,Sábado,Hambúrguer,107.62,Não,Nublado,11.99,Intenso,Bicicleta,60
+389,2026-03-04,19:00,Quarta-feira,Comida japonesa,26.74,Não,Ensolarado,13.49,Intenso,Moto,51
+390,2026-03-27,10:00,Sexta-feira,Hambúrguer,91.35,Não,Nublado,14.37,Intenso,Moto,68
+391,2026-02-20,12:00,Sexta-feira,Comida japonesa,57.39,Sim,Nublado,12.02,Intenso,Carro,56
+392,2026-01-25,21:00,Domingo,Comida japonesa,59.88,Sim,Ensolarado,5.42,Moderado,Bicicleta,31
+393,2026-02-27,20:00,Sexta-feira,Pizza,65.88,Não,Ensolarado,10.63,Moderado,Moto,38
+394,2026-03-04,14:00,Quarta-feira,Pizza,100.77,Sim,Ensolarado,7.13,Moderado,Carro,28
+395,2026-03-03,15:00,Terça-feira,Hambúrguer,63.43,Não,Ensolarado,4.57,Moderado,Carro,35
+396,2026-01-22,13:00,Quinta-feira,Comida japonesa,115.25,Não,Ensolarado,12.77,Intenso,Bicicleta,61
+397,2026-02-27,21:00,Sexta-feira,Hambúrguer,72.59,Sim,Ensolarado,1.54,Intenso,Bicicleta,32
+398,2026-02-27,11:00,Sexta-feira,Lanches,28.89,Não,Ensolarado,13.62,Intenso,Carro,55
+399,2026-03-27,22:00,Sexta-feira,Hambúrguer,121.89,Sim,Chuvoso,7.46,Baixo,Moto,40
+400,2026-02-18,19:00,Quarta-feira,Bebidas,57.15,Não,Nublado,9.92,Moderado,Carro,43
+401,2026-02-21,22:00,Sábado,Hambúrguer,76.26,Sim,Ensolarado,10.23,Moderado,Bicicleta,37
+402,2026-02-11,15:00,Quarta-feira,Bebidas,109.11,Não,Chuvoso,13.53,Intenso,Moto,68
+403,2026-03-11,14:00,Quarta-feira,Bebidas,63.22,Não,Chuvoso,9.91,Moderado,Moto,53
+404,2026-01-15,20:00,Quinta-feira,Bebidas,27.36,Sim,Chuvoso,9.6,Moderado,Carro,56
+405,2026-02-23,10:00,Segunda-feira,Lanches,68.61,Não,Nublado,1.93,Intenso,Bicicleta,38
+406,2026-03-01,14:00,Domingo,Hambúrguer,142.78,Não,Ensolarado,8.26,Baixo,Carro,25
+407,2026-01-08,15:00,Quinta-feira,Hambúrguer,103.43,Sim,Chuvoso,3.1,Baixo,Carro,35
+408,2026-02-22,14:00,Domingo,Lanches,107.29,Não,Nublado,11.32,Baixo,Carro,41
+409,2026-03-01,15:00,Domingo,Comida japonesa,102.2,Sim,Nublado,8.17,Intenso,Moto,56
+410,2026-01-05,15:00,Segunda-feira,Pizza,45.87,Não,Nublado,10.52,Moderado,Moto,52
+411,2026-03-09,18:00,Segunda-feira,Hambúrguer,74.38,Sim,Chuvoso,1.58,Intenso,Bicicleta,51
+412,2026-01-06,13:00,Terça-feira,Pizza,117.62,Não,Ensolarado,2.19,Intenso,Bicicleta,32
+413,2026-02-16,22:00,Segunda-feira,Lanches,33.18,Não,Chuvoso,11.03,Moderado,Carro,63
+414,2026-02-24,19:00,Terça-feira,Comida japonesa,56.12,Não,Chuvoso,2.01,Baixo,Carro,32
+415,2026-02-09,18:00,Segunda-feira,Comida japonesa,55.92,Sim,Ensolarado,2.0,Baixo,Carro,26
+416,2026-02-21,20:00,Sábado,Comida japonesa,76.16,Sim,Ensolarado,1.17,Intenso,Bicicleta,30
+417,2026-01-16,18:00,Sexta-feira,Lanches,147.45,Sim,Ensolarado,14.39,Baixo,Moto,43
+418,2026-01-13,12:00,Terça-feira,Bebidas,28.78,Sim,Nublado,11.33,Intenso,Moto,58
+419,2026-01-30,12:00,Sexta-feira,Bebidas,87.43,Não,Ensolarado,5.95,Intenso,Carro,43
+420,2026-01-19,19:00,Segunda-feira,Pizza,43.32,Não,Chuvoso,5.15,Moderado,Carro,48
+421,2026-01-17,14:00,Sábado,Bebidas,146.19,Sim,Ensolarado,5.9,Moderado,Carro,32
+422,2026-03-04,13:00,Quarta-feira,Bebidas,34.73,Sim,Chuvoso,11.85,Moderado,Carro,61
+423,2026-01-19,19:00,Segunda-feira,Comida japonesa,72.47,Sim,Nublado,10.26,Intenso,Bicicleta,57
+424,2026-02-27,15:00,Sexta-feira,Comida japonesa,115.93,Não,Chuvoso,3.59,Moderado,Moto,39
+425,2026-02-24,11:00,Terça-feira,Pizza,111.59,Sim,Chuvoso,3.44,Baixo,Carro,36
+426,2026-03-31,13:00,Terça-feira,Hambúrguer,74.95,Sim,Ensolarado,2.38,Baixo,Bicicleta,18
+427,2026-03-31,22:00,Terça-feira,Pizza,65.05,Não,Ensolarado,10.24,Intenso,Carro,60
+428,2026-03-03,13:00,Terça-feira,Pizza,71.69,Não,Chuvoso,11.7,Intenso,Carro,55
+429,2026-01-23,15:00,Sexta-feira,Lanches,54.36,Sim,Ensolarado,4.71,Moderado,Moto,33
+430,2026-01-09,15:00,Sexta-feira,Lanches,46.69,Não,Nublado,1.29,Intenso,Carro,30
+431,2026-01-12,10:00,Segunda-feira,Pizza,82.8,Sim,Nublado,2.15,Intenso,Moto,37
+432,2026-01-01,19:00,Quinta-feira,Pizza,54.91,Não,Ensolarado,14.55,Baixo,Moto,44
+433,2026-02-27,15:00,Sexta-feira,Pizza,57.37,Sim,Nublado,5.14,Baixo,Moto,35
+434,2026-01-01,12:00,Quinta-feira,Bebidas,105.38,Sim,Ensolarado,11.77,Moderado,Bicicleta,42
+435,2026-02-03,20:00,Terça-feira,Lanches,145.91,Sim,Chuvoso,9.75,Intenso,Bicicleta,67
+436,2026-02-17,11:00,Terça-feira,Pizza,98.47,Sim,Chuvoso,6.35,Intenso,Moto,50
+437,2026-03-30,22:00,Segunda-feira,Comida japonesa,30.01,Não,Nublado,3.88,Baixo,Carro,32
+438,2026-01-01,19:00,Quinta-feira,Comida japonesa,29.83,Não,Ensolarado,2.7,Intenso,Moto,34
+439,2026-01-16,21:00,Sexta-feira,Bebidas,143.69,Não,Ensolarado,9.61,Baixo,Carro,35
+440,2026-03-02,12:00,Segunda-feira,Bebidas,58.65,Não,Nublado,11.84,Moderado,Moto,47
+441,2026-03-05,14:00,Quinta-feira,Hambúrguer,31.97,Sim,Chuvoso,10.01,Baixo,Carro,52
+442,2026-03-04,15:00,Quarta-feira,Hambúrguer,97.88,Sim,Nublado,8.42,Intenso,Bicicleta,55
+443,2026-03-10,21:00,Terça-feira,Hambúrguer,101.07,Não,Chuvoso,1.59,Moderado,Carro,38
+444,2026-01-22,15:00,Quinta-feira,Bebidas,104.31,Não,Ensolarado,14.56,Baixo,Moto,40
+445,2026-03-08,13:00,Domingo,Bebidas,54.76,Não,Chuvoso,12.18,Baixo,Bicicleta,48
+446,2026-03-17,12:00,Terça-feira,Bebidas,21.96,Não,Nublado,5.1,Moderado,Carro,31
+447,2026-01-26,13:00,Segunda-feira,Comida japonesa,145.45,Não,Ensolarado,14.72,Moderado,Carro,41
+448,2026-01-16,10:00,Sexta-feira,Bebidas,52.62,Sim,Nublado,9.43,Baixo,Carro,43
+449,2026-02-20,13:00,Sexta-feira,Comida japonesa,107.88,Sim,Nublado,9.15,Intenso,Carro,51
+450,2026-03-27,10:00,Sexta-feira,Hambúrguer,111.86,Sim,Chuvoso,11.47,Baixo,Carro,49
+451,2026-02-26,10:00,Quinta-feira,Hambúrguer,99.3,Não,Nublado,12.36,Moderado,Bicicleta,56
+452,2026-01-29,21:00,Quinta-feira,Hambúrguer,60.68,Não,Chuvoso,10.19,Baixo,Bicicleta,45
+453,2026-03-19,15:00,Quinta-feira,Pizza,55.24,Não,Ensolarado,2.79,Moderado,Bicicleta,23
+454,2026-03-10,14:00,Terça-feira,Pizza,97.7,Não,Chuvoso,5.74,Moderado,Bicicleta,44
+455,2026-02-16,22:00,Segunda-feira,Lanches,132.59,Sim,Ensolarado,13.99,Intenso,Moto,53
+456,2026-03-03,13:00,Terça-feira,Lanches,143.08,Sim,Chuvoso,4.14,Moderado,Bicicleta,43
+457,2026-03-10,22:00,Terça-feira,Lanches,33.77,Não,Nublado,6.21,Moderado,Carro,36
+458,2026-03-17,12:00,Terça-feira,Pizza,40.13,Sim,Chuvoso,7.05,Intenso,Carro,54
+459,2026-01-16,10:00,Sexta-feira,Pizza,142.82,Sim,Chuvoso,7.15,Moderado,Bicicleta,45
+460,2026-03-31,15:00,Terça-feira,Lanches,115.75,Não,Ensolarado,9.58,Intenso,Carro,49
+461,2026-03-31,11:00,Terça-feira,Lanches,134.79,Não,Nublado,14.2,Intenso,Bicicleta,63
+462,2026-02-17,19:00,Terça-feira,Bebidas,46.34,Não,Chuvoso,4.37,Moderado,Carro,40
+463,2026-03-26,21:00,Quinta-feira,Lanches,96.39,Não,Nublado,2.7,Moderado,Moto,29
+464,2026-02-08,14:00,Domingo,Bebidas,111.15,Não,Chuvoso,3.76,Baixo,Moto,34
+465,2026-02-02,18:00,Segunda-feira,Comida japonesa,108.41,Não,Chuvoso,13.42,Intenso,Bicicleta,68
+466,2026-01-23,21:00,Sexta-feira,Pizza,73.06,Sim,Nublado,10.04,Baixo,Bicicleta,39
+467,2026-01-10,11:00,Sábado,Lanches,22.0,Sim,Chuvoso,5.0,Moderado,Bicicleta,40
+468,2026-03-10,19:00,Terça-feira,Pizza,95.78,Não,Nublado,12.42,Baixo,Carro,48
+469,2026-02-03,11:00,Terça-feira,Pizza,52.9,Sim,Chuvoso,13.06,Intenso,Bicicleta,69
+470,2026-02-21,13:00,Sábado,Pizza,78.53,Não,Ensolarado,12.85,Baixo,Moto,39
+471,2026-01-10,10:00,Sábado,Comida japonesa,144.49,Não,Nublado,13.86,Intenso,Carro,63
+472,2026-01-19,14:00,Segunda-feira,Hambúrguer,71.87,Não,Chuvoso,4.53,Moderado,Bicicleta,42
+473,2026-02-27,20:00,Sexta-feira,Lanches,129.17,Não,Chuvoso,11.57,Moderado,Carro,49
+474,2026-01-01,10:00,Quinta-feira,Hambúrguer,44.51,Sim,Ensolarado,7.45,Intenso,Carro,46
+475,2026-03-10,20:00,Terça-feira,Hambúrguer,107.42,Não,Nublado,12.79,Moderado,Bicicleta,47
+476,2026-01-04,22:00,Domingo,Hambúrguer,147.01,Sim,Chuvoso,11.2,Moderado,Carro,59
+477,2026-01-16,19:00,Sexta-feira,Pizza,33.25,Não,Ensolarado,11.87,Moderado,Moto,44
+478,2026-01-24,15:00,Sábado,Bebidas,21.08,Não,Chuvoso,10.19,Moderado,Moto,57
+479,2026-03-21,18:00,Sábado,Pizza,76.37,Não,Nublado,3.48,Intenso,Carro,38
+480,2026-01-02,12:00,Sexta-feira,Pizza,32.04,Sim,Chuvoso,8.63,Baixo,Bicicleta,45
+481,2026-02-01,10:00,Domingo,Hambúrguer,117.29,Não,Chuvoso,14.79,Baixo,Carro,61
+482,2026-03-25,14:00,Quarta-feira,Pizza,138.89,Não,Chuvoso,14.12,Moderado,Moto,60
+483,2026-01-24,11:00,Sábado,Hambúrguer,76.42,Não,Chuvoso,1.6,Baixo,Carro,28
+484,2026-01-12,14:00,Segunda-feira,Bebidas,53.63,Sim,Ensolarado,3.31,Baixo,Carro,24
+485,2026-02-19,19:00,Quinta-feira,Lanches,76.47,Sim,Ensolarado,2.84,Moderado,Moto,29
+486,2026-02-04,22:00,Quarta-feira,Hambúrguer,114.05,Sim,Nublado,11.16,Moderado,Carro,45
+487,2026-02-02,20:00,Segunda-feira,Bebidas,21.18,Não,Ensolarado,12.45,Baixo,Carro,32
+488,2026-02-02,11:00,Segunda-feira,Lanches,96.63,Sim,Ensolarado,3.99,Intenso,Bicicleta,36
+489,2026-03-02,12:00,Segunda-feira,Comida japonesa,99.73,Não,Nublado,8.08,Moderado,Bicicleta,44
+490,2026-02-20,12:00,Sexta-feira,Hambúrguer,102.9,Sim,Ensolarado,12.77,Intenso,Moto,52
+491,2026-02-12,10:00,Quinta-feira,Hambúrguer,51.46,Sim,Ensolarado,11.26,Baixo,Moto,37
+492,2026-01-12,19:00,Segunda-feira,Comida japonesa,112.83,Não,Nublado,8.59,Moderado,Moto,40
+493,2026-03-08,15:00,Domingo,Comida japonesa,31.88,Sim,Nublado,9.26,Intenso,Bicicleta,45
+494,2026-03-06,19:00,Sexta-feira,Hambúrguer,45.91,Não,Nublado,8.12,Moderado,Moto,39
+495,2026-02-02,22:00,Segunda-feira,Comida japonesa,134.07,Não,Chuvoso,5.17,Baixo,Moto,40
+496,2026-02-09,20:00,Segunda-feira,Pizza,116.03,Sim,Chuvoso,8.91,Intenso,Moto,50
+497,2026-03-15,14:00,Domingo,Lanches,21.79,Não,Nublado,10.64,Baixo,Bicicleta,41
+498,2026-02-12,12:00,Quinta-feira,Lanches,52.29,Não,Nublado,13.23,Baixo,Carro,41
+499,2026-02-13,14:00,Sexta-feira,Lanches,47.87,Sim,Nublado,9.91,Moderado,Moto,47
+500,2026-01-29,14:00,Quinta-feira,Pizza,55.2,Sim,Chuvoso,11.66,Intenso,Carro,68
